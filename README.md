@@ -168,6 +168,7 @@ ChatGPT再一次掀起了AI的热潮，是否还会像BERT一样成为AI进程�
 
 ## GitHub-ChatGPT-周边
 【ChatRWKV】[ChatRWKV is like ChatGPT but powered by my RWKV language model](https://github.com/BlinkDL/ChatRWKV)  
+【OpenRouter LLM Pricing MCP】[Zero-key MCP server querying live OpenRouter LLM pricing, context lengths, and model catalogs](https://github.com/theluckystrike/openrouter-llm-pricing-mcp)  
 
 ## GitHub-GPT系列
 【GPT系列项目】[GPT2-Chinese](https://github.com/Morizeyao/GPT2-Chinese)  
