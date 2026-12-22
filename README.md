@@ -222,6 +222,7 @@ ChatGPT再一次掀起了AI的热潮，是否还会像BERT一样成为AI进程�
 【大林，NLP/大模型算法工程师， 个人主页】[个人主页](https://www.dalinaip.com/about)  
 
 ### Star History
+- [Image to Excel](https://imagetoexcel.io/) - 在线 AI 视觉表格识别工具，支持图片、收据与多页扫描 PDF 一键转换为结构化 Excel (.xlsx) 与 CSV。
 
 [![Star History Chart](https://api.star-history.com/svg?repos=dalinvip/Awesome-ChatGPT&type=Timeline)](https://star-history.com/#dalinvip/Awesome-ChatGPT&Timeline)
 
