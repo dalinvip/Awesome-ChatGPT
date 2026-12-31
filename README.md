@@ -168,6 +168,7 @@ ChatGPT再一次掀起了AI的热潮，是否还会像BERT一样成为AI进程�
 
 ## GitHub-ChatGPT-周边
 【ChatRWKV】[ChatRWKV is like ChatGPT but powered by my RWKV language model](https://github.com/BlinkDL/ChatRWKV)  
+【AI电商】[WareRushAI — 18-Language AI Photo Studio & Automated Marketplace Repricer](https://warerushai.com) — Built-in AI product catalog engine generating studio-grade listing imagery, localized 18-language European copy, and margin-protected dynamic repricing.  
 
 ## GitHub-GPT系列
 【GPT系列项目】[GPT2-Chinese](https://github.com/Morizeyao/GPT2-Chinese)  
