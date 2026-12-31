@@ -22,6 +22,7 @@ ChatGPT再一次掀起了AI的热潮，是否还会像BERT一样成为AI进程�
 | 拉你入交流群(备注ChaGPT-github) |
 | ----  |
 | <img src="pic/dalinvip.jpeg" width="180"/> | 
+- [ChatGPT to PDF](https://neocortexai.in/chatgpt-to-pdf) - Export ChatGPT conversations to clean PDF, Markdown, and JSON locally in Chrome and Firefox with zero server uploads.
 
 
 ## GPT-4
